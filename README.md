@@ -17,6 +17,8 @@ It is one of the core Enso infrastructure packages and is designed to be reused 
 
 ## Installation
 
+Use OpenSpout 5.16.1 or later in the 5.x series for the [ODS and XLSX reader security fix](https://github.com/openspout/openspout/security/advisories/GHSA-84qc-g7hh-cwgg). OpenSpout 4.x remains compatible but does not include this fix.
+
 Install the package:
 
 ```bash
